@@ -1,0 +1,9 @@
+{
+  "name": "NOROI STUDIO",
+  "short_name": "NOROI",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#141215",
+  "theme_color": "#141215",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
